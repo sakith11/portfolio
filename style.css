@@ -10,3 +10,44 @@ body {
     border: 2px solid #333;
     border-radius: 15px;
 }
+
+.projects_heading {
+    width: 50%;
+    padding: 20px;
+    margin-left: 25%;
+    background-color: #f0f0f0;
+    border: 2px solid #333;
+    border-radius: 15px;
+}
+
+.project_cards_section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project_card {
+    display: block;
+    width: 300px;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+    background-color: white;
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project_card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.project_card h3 {
+    margin-top: 0;
+}
+
+.project_card p {
+    color: #555;
+}
