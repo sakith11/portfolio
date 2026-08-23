@@ -1,13 +1,29 @@
 body {
-    background-color: #d0d8dc;
+    background-image: url("images/background.png");
+    /* background-size: cover; */
+    background-position: center;
+    background-repeat: repeat;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Klee One", cursive;
+    color: #e0905f;
+}
+
+.name_heading {
+    font-family: "Klee One", cursive;
+    color: #e0905f;
+    font-size: 450%
 }
 
 .heading_box {
     width: 50%;
     padding: 20px;
     margin-left: 25%;
-    background-color: #f0f0f0;
-    border: 2px solid #333;
+    /* background-color: #f0f0f0; */
+    border: 2px solid #dcc4ba;
     border-radius: 15px;
 }
 
@@ -15,12 +31,15 @@ body {
     width: 50%;
     padding: 20px;
     margin-left: 25%;
-    background-color: #f0f0f0;
-    border: 2px solid #333;
-    border-radius: 15px;
+    font-size: 200%;
+    /* background-color: #f0f0f0; */
+    /* border: 2px solid #333;
+    border-radius: 15px; */
+    font-family: "Klee One", cursive;
 }
 
 .project_cards_section {
+    margin-left: 25%;
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
@@ -34,7 +53,7 @@ body {
     border-radius: 10px;
     text-decoration: none;
     color: black;
-    background-color: white;
+    background-color: #e2c9c4;
 
     transition: transform 0.2s, box-shadow 0.2s;
 }
